@@ -75,14 +75,14 @@ Sävy asiallinen, lyhyt ja helposti lähestyttävä. Sisältö suoraviivaista ja
 
 ## 7. Mitä tarvitsemme teiltä
 
-Koneista kuvia?
-Koneiden hinnat?
-Koneiden avainsanoja, esimerkiksi kaivuri, kaivinkone, oja jne kuvaamaan koneiden käyttöä myös ei teknisestä näkökulmasta.
-Kone kategoriat, mitä kaikkia on saatavilla?
-Yrityksen toimialue ja aukioloajat?
-Yrityksen historia ja kuvaus, mita halutaan sivuilla kertoa?
-Yrittäjän yritys filosofia tiivistelmä, miksi firma on olemassa ja mikä on tavoite jne...?
-Onko saatavissa koneiden tekniset esitteet pdf muodossa?
+- Koneista kuvia?
+- Koneiden hinnat?
+- Koneiden avainsanoja, esimerkiksi kaivuri, kaivinkone, oja jne kuvaamaan koneiden käyttöä myös ei teknisestä näkökulmasta.
+- Kone kategoriat, mitä kaikkia on saatavilla?
+- Yrityksen toimialue ja aukioloajat?
+- Yrityksen historia ja kuvaus, mita halutaan sivuilla kertoa?
+- Yrittäjän yritys filosofia tiivistelmä, miksi firma on olemassa ja mikä on tavoite jne...?
+- Onko saatavissa koneiden tekniset esitteet pdf muodossa?
 
 Sivuilla käytetään bacon ipsum materiaalia tekstien tilalla sekä placeholder kuvia.
 
