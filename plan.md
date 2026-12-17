@@ -28,26 +28,26 @@ Kohderyhmiä katsoessa on aika selvää, että kuljetuspalvelu tulee olemaan tä
 - Tarvitsee todennäköisesti enemmän infoa koneen löytämiseen kuin edellinen kohderyhmä.
 - Voi tarvita konetta esimerkiksi mökillä
 
-# 3. Sivukartta
+## 3. Sivukartta
 
-## Etusivu
+### Etusivu
 Sivun cta on selkeästi linkki kone listaukseen. Yrityksen nimeä tulee korostaa fiksusti ja kuljetuspalvelu tuoda esille myös tässä yhteydessä.
 Sivulla on hyvä korostaa myös muitakin yhteydenotto keinoja, tarkoitus on mielestäni saada ihmiset vain kysymään jotain kautta.
 Mielestäni nämä molemmat on hyvä nostaa niin ettei scrollaamista mobiilissa tarvita.
 Omistajan lyhyt sanonta ja  kuvaus täydentävät luotettavuuden vaikutelmaa. Linkki about sivulle tästä.
 
-## Listaus
+### Listaus
 
 Tällä sivulla listataan koneet, asiakas antoi jo speksit mitkä pitää olla heti näkyvissä (tyyppi, paino, päivähinta ja milloin kone on vapaana).
 Mistä tulee kone vapaa missä tallennettu nyt ja miten sitä muokataan?
 Koneita pitää pystyä suodattamaan kategorialla esimerkiksi kaivuri, klapikone jne. Koneen kuvanyhteydessä esiintyy haku indeksoituja kotiremontoijia helpottavia tägejä esimerkiksi "salaojahommiin", "ojankaivuuseen", "purkutöihin". Koneilla voisi olla lisäksi ladattava esite, nappi varaukseen jossa tiedot täytetään varauslomakkeeseen automaattisesti.
 
-## Kontaktointi
+### Kontaktointi
 
 Läheisessä yhteistyössä listauksen kanssa. Lomake millä asiakas tekee tiedustelee konetta. HUOM. ei ole tilaus lomake.
 Automaattitäyttö helpottaa asiakkaiden elämää.
 
-## About sivu
+### About sivu
 
 Kertoo yrityksen historian.
 
