@@ -1,0 +1,187 @@
+<mxfile host="Electron">
+  <diagram name="Sivu-1" id="iE7Dm77bitiMtk1clCDx">
+    <mxGraphModel dx="1414" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sBOLzakY28aeMNA4txVe-1" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shadow=0;dashed=0;strokeWidth=1;shape=mxgraph.android.phone2;strokeColor=#c0c0c0;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="390" width="200" x="80" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="180" x="90" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Navigointi" vertex="1">
+          <mxGeometry height="30" width="60" x="290" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-9" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="10" width="20" x="240" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-4" edge="1" parent="sBOLzakY28aeMNA4txVe-9" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint x="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-6" edge="1" parent="sBOLzakY28aeMNA4txVe-9" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="5" as="sourcePoint" />
+            <mxPoint x="20" y="5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-7" edge="1" parent="sBOLzakY28aeMNA4txVe-9" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="10" as="sourcePoint" />
+            <mxPoint x="20" y="10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-10" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;strokeWidth=1;shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="100" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Kone-Kallio" vertex="1">
+          <mxGeometry height="30" width="90" x="120" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Koneet" vertex="1">
+          <mxGeometry height="30" width="160" x="100" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Kone-Kalliolta palvelevaa konevuokrausta xx alueella.&amp;nbsp;&lt;div&gt;Kuljetuksella tai noudolla!&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="100" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Haluaisitko neuvontaa tai apua?&lt;div&gt;&lt;br&gt;&lt;div&gt;Tavoitat meidät puhelimitse arkipäivisin (8-17) tai lomakkeella&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="160" x="100" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ota yhteyttä" vertex="1">
+          <mxGeometry height="30" width="90" x="100" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-18" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shadow=0;dashed=0;strokeWidth=1;shape=mxgraph.android.phone2;strokeColor=#c0c0c0;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="390" width="200" x="450" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="290" width="160" x="480" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Kone-Kallio Oy" vertex="1">
+          <mxGeometry height="30" width="90" x="490" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-21" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;strokeWidth=1;shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="490" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Auki: Ma-pe, 8-17&lt;/div&gt;Puhelin: +358123456" vertex="1">
+          <mxGeometry height="30" width="120" x="490" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="X" vertex="1">
+          <mxGeometry height="30" width="30" x="600" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Backdrop sulkee menun" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.1;entryY=0.295;entryDx=0;entryDy=0;entryPerimeter=0;" target="sBOLzakY28aeMNA4txVe-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="370" as="sourcePoint" />
+            <mxPoint x="440" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.45;entryY=0.885;entryDx=0;entryDy=0;entryPerimeter=0;" target="sBOLzakY28aeMNA4txVe-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="420" as="sourcePoint" />
+            <mxPoint x="420" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-32" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="90" width="80" x="550" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-27" parent="sBOLzakY28aeMNA4txVe-32" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Etusivu" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-28" parent="sBOLzakY28aeMNA4txVe-32" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Koneet" vertex="1">
+          <mxGeometry height="30" width="60" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-29" parent="sBOLzakY28aeMNA4txVe-32" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Yritys" vertex="1">
+          <mxGeometry height="30" width="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-30" parent="sBOLzakY28aeMNA4txVe-32" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Yhteydenotto" vertex="1">
+          <mxGeometry height="30" width="80" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-33" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.browserWindow;rSize=0;strokeColor=#666666;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=,;recursiveResize=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="560" width="550" x="710" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-34" parent="sBOLzakY28aeMNA4txVe-33" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.anchor;fontSize=17;fontColor=#666666;align=left;whiteSpace=wrap;" value="index" vertex="1">
+          <mxGeometry height="26" width="110" x="60" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-35" parent="sBOLzakY28aeMNA4txVe-33" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.anchor;rSize=0;fontSize=17;fontColor=#666666;align=left;" value="https://www.draw.io" vertex="1">
+          <mxGeometry height="26" width="250" x="130" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-36" parent="sBOLzakY28aeMNA4txVe-33" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;strokeWidth=1;shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="10" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-37" parent="sBOLzakY28aeMNA4txVe-33" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Kone-Kallio" vertex="1">
+          <mxGeometry height="30" width="90" x="40" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-43" connectable="0" parent="sBOLzakY28aeMNA4txVe-33" style="group" value="" vertex="1">
+          <mxGeometry height="30" width="220" x="301" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-39" parent="sBOLzakY28aeMNA4txVe-43" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" value="Etusivu" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-40" parent="sBOLzakY28aeMNA4txVe-43" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" value="Koneet" vertex="1">
+          <mxGeometry height="30" width="60" x="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-41" parent="sBOLzakY28aeMNA4txVe-43" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" value="Yritys" vertex="1">
+          <mxGeometry height="30" width="60" x="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-42" parent="sBOLzakY28aeMNA4txVe-43" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" value="Yhteydenotto" vertex="1">
+          <mxGeometry height="30" width="80" x="140" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-46" parent="sBOLzakY28aeMNA4txVe-33" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="410" x="60" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-51" parent="sBOLzakY28aeMNA4txVe-33" style="rounded=0;whiteSpace=wrap;html=1;" value="Koneet" vertex="1">
+          <mxGeometry height="30" width="160" x="270" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-52" parent="sBOLzakY28aeMNA4txVe-33" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Cupim spare ribs prosciutto polony pork loin capicola pork belly, turkey andouille boudin brisket. Fatback spare ribs pork belly shank capicola picanha tail." vertex="1">
+          <mxGeometry height="130" width="140" x="80" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-53" parent="sBOLzakY28aeMNA4txVe-33" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Cupim spare ribs prosciutto polony pork loin capicola pork belly" vertex="1">
+          <mxGeometry height="60" width="140" x="280" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-56" connectable="0" parent="sBOLzakY28aeMNA4txVe-33" style="group" value="" vertex="1">
+          <mxGeometry height="140" width="235" x="286" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-50" parent="sBOLzakY28aeMNA4txVe-56" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;strokeWidth=1;shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="70" width="70" x="150" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-49" parent="sBOLzakY28aeMNA4txVe-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="- Make" vertex="1">
+          <mxGeometry height="30" width="60" x="155" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-45" parent="sBOLzakY28aeMNA4txVe-56" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="235" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-48" parent="sBOLzakY28aeMNA4txVe-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Cupim spare ribs prosciutto polony pork loin capicola pork belly, turkey andouille boudin brisket. Fatback spare ribs pork belly shank capicola picanha tail." vertex="1">
+          <mxGeometry height="130" width="140" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-54" parent="sBOLzakY28aeMNA4txVe-56" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;strokeWidth=1;shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="155" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-55" parent="sBOLzakY28aeMNA4txVe-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="- make" vertex="1">
+          <mxGeometry height="30" width="60" x="150" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-57" connectable="0" parent="sBOLzakY28aeMNA4txVe-33" style="group" value="" vertex="1">
+          <mxGeometry height="140" width="235" x="30" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-58" parent="sBOLzakY28aeMNA4txVe-57" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;strokeWidth=1;shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="70" width="70" x="150" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-59" parent="sBOLzakY28aeMNA4txVe-57" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="- Make" vertex="1">
+          <mxGeometry height="30" width="60" x="155" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-60" parent="sBOLzakY28aeMNA4txVe-57" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="235" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-61" parent="sBOLzakY28aeMNA4txVe-57" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Cupim spare ribs prosciutto polony pork loin capicola pork belly, turkey andouille boudin brisket. Fatback spare ribs pork belly shank capicola picanha tail." vertex="1">
+          <mxGeometry height="70" width="220" x="7.5" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="sBOLzakY28aeMNA4txVe-64" parent="sBOLzakY28aeMNA4txVe-57" style="rounded=0;whiteSpace=wrap;html=1;" value="Ota yhteyttä" vertex="1">
+          <mxGeometry height="30" width="90" x="72.5" y="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
