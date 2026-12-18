@@ -20,11 +20,36 @@
         </nav>
     </header>
     <main>
-        <h1>Contact placeholder header...</h1>
-        <p>Some content....</p>
+        <h1>Ota yhteyttä</h1>
         <section>
-            <h2>Content section 1</h2>
-            <p>Content section 1 content</p>
+            <h2>Konekysely</h2>
+            <form>
+                <label for="machine-name">Koneen nimi:</label>
+                <input name="machine-name" id="machine-name" type="text" required>
+
+                <label for="rent-start">Alkaen:</label>
+                <input type="datetime-local" name="rent-start" id="rent-start" required>
+
+                <label for="rent-end">Loppuen:</label>
+                <input type="datetime-local" name="rent-end" id="rent-end" required>
+
+                <label for="user-email">Sähköposti:</label>
+                <input name="user-email" id="user-email" type="email" required>
+
+                <label for="user-phone">Puhelin:</label>
+                <input name="user-phone" id="user-phone" type="tel" required>
+
+                <label for="extra-info">Lisätiedot:</label>
+                <textarea name="extra-info" id="extra-info" placeholder="Lisätietoja"></textarea>
+
+                <button type="submit">Lähetä</button>
+            </form>
+        </section>
+        <section>
+            <h2>Puhelimitse tai sähköpostilla:</h2>
+            <p>Markku: <a href="tel:+358123456">+358123456</a></p>
+            <p>X: <a href="tel:+358123456">+358123456</a></p>
+            <p>Email: <a href="mailto:something@email.com">something@email.com</a></p>
         </section>
     </main>
     <footer>
