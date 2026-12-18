@@ -83,6 +83,7 @@ Sävy asiallinen, lyhyt ja helposti lähestyttävä. Sisältö suoraviivaista ja
 - Yrityksen historia ja kuvaus, mita halutaan sivuilla kertoa?
 - Yrittäjän yritys filosofia tiivistelmä, miksi firma on olemassa ja mikä on tavoite jne...?
 - Onko saatavissa koneiden tekniset esitteet pdf muodossa?
+- Y tunnus, osoite?
 
 Sivuilla käytetään bacon ipsum materiaalia tekstien tilalla sekä placeholder kuvia.
 
